@@ -66,6 +66,10 @@ are data: they can grow in any release.)
   `Series.swapaxes` → `transpose`, the groupby `fillna` methods → `ffill`, `Series.view` and `Index.format` →
   `astype`, `pandas.value_counts` → `Series.value_counts`, and `arrays.PandasArray` →
   `arrays.NumpyExtensionArray` (all removed in 3.0.0) (#86).
+- Migration hints for Streamlit, from its own deprecation messages and release notes: `st.experimental_memo` →
+  `st.cache_data`, `st.experimental_singleton` → `st.cache_resource`, `st.cache` → `st.cache_data`, and
+  `st.experimental_data_editor`, `st.experimental_audio_input` and `st.experimental_user` → the same names without
+  `experimental_` (#87).
 
 ## [1.2.1] - 2026-11-28
 
