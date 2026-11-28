@@ -481,7 +481,7 @@ url = "https://pydantic.dev/docs/ai/overview/migration/"
 package = "pydantic-ai-slim"
 path = "pydantic_ai.result.StreamedRunResult.stream_responses"
 target = "pydantic_ai.result.StreamedRunResult.stream_response"
-quote = "StreamedRunResult.stream_responses() (plural, yielding (response, is_last)) | stream_response() (singular, yielding a bare ModelResponse; read the old is_last as response.state != 'incomplete')"
+quote = "StreamedRunResult.stream_responses() (plural, yielding (response, is_last)) | stream_response() (singular, yielding a bare ModelResponse"
 url = "https://pydantic.dev/docs/ai/overview/migration/"
 
 [[hint]]
