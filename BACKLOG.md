@@ -95,6 +95,12 @@ What still needs a person, about once a month:
 
 In order. The first line of each phase is what it delivers.
 
+**A fresh upgrade set on all 60 packages**
+- [ ] **DT-QA-29**: holdout 2026-11h, real upgrades drawn across all 60 packages (none of the earlier sets touches
+  the seven added from 2026-11-23), scored first by DepTime (bars: 90% of breaks found, 1% of working uses flagged),
+  then Claude Haiku 5.5 alone, Qwen3.5 9B alone and Qwen with DepTime's tools; protocol in
+  `bench/holdout/2026-11h/README.md` · `P1` `M`
+
 **False alarms found 2026-11-27**
 - [x] **DT-DATA-103** (2026-11-28): a base class griffe can't follow is read (numpy's `matrix`, `memmap` and
   `recarray`, redis's async commands, transformers 5's Python tokenizers), a stub class merged through an import
