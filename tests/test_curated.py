@@ -217,6 +217,8 @@ def test_every_curated_quote_appears_verbatim_at_its_url():
                     f"{h.path}: at {h.url.partition('#')[0]}, but not in lines {h.url.partition('#')[2]}"
                 )
     assert not wrong, "\n".join(wrong)
+
+
 def test_dspy_3_5_hints_name_what_its_upgrade_table_says_replaces_removed_apis():
     rows = {
         "Tool.format_as_litellm_function_call() | Tool.as_function_tool()": {
